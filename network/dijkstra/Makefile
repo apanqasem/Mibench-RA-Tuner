@@ -1,3 +1,6 @@
+FILE1 = dijkstra_large.c
+FILE2 = dijkstra_small.c
+
 all:  dijkstra_large dijkstra_small
 
 dijkstra_large: dijkstra_large.c Makefile
