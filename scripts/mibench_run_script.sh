@@ -9,7 +9,7 @@ source xen_config.sh
 
 total_runtime=0
 for ((j = 0; j < $N; j++)); do
-	runtime=`(time for ((i = 0; i < $reps; i++)); do ./${commands[$j]}; done) 2>&1 | grep "user" | awk '{print $2}'` 
+	runtime=`(time for ((i = 0; i < $reps; i++)); do eval ./${commands[$j]}; done) 2>&1 | grep "user" | awk '{print $2}'` 
 	min=`echo $runtime | awk -F "m" '{print $1}'`
 	sec=`echo $runtime | awk -F "m" '{print $2}' | sed 's/s//'`
 

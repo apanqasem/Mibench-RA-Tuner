@@ -1,4 +1,4 @@
-FILE = rijndael aes.c aesxam.c
+FILE = aes.c aesxam.c
 
 all: rijndael
 

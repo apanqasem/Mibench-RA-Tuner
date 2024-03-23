@@ -4,7 +4,7 @@ RUN_CONFIG_SCRIPT=$2
 
 pushd ${MIBENCH_HOME} > /dev/null
 
-benches="basicmath bitcount qsort susan dijkstra patricia stringsearch rijnadel sha FFT"
+benches="basicmath bitcount qsort susan dijkstra patricia stringsearch sha FFT"
 
 mibench_run_config_file="runme_large.sh"
 
@@ -28,7 +28,7 @@ for domain in `ls`; do
       if exists_in_list "$benches" $bench; then
          echo -e "  " $bench
          pushd $bench > /dev/null
-				 rm -rf *.bc *.s *_opt output 
+				 rm -rf *.bc *.s *_opt output* 
          popd > /dev/null
       fi
     done

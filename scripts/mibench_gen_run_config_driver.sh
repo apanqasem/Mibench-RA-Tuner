@@ -4,8 +4,7 @@ RUN_CONFIG_SCRIPT=$2
 
 pushd ${MIBENCH_HOME} > /dev/null
 
-benches="basicmath bitcount qsort susan dijkstra patricia sytingsearch rijnadel sha FFT"
-
+benches="basicmath bitcount qsort susan dijkstra patricia stringsearch sha FFT"
 mibench_run_config_file="runme_large.sh"
 
 function exists_in_list() {

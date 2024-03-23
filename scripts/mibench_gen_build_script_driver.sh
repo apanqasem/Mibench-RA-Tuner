@@ -9,7 +9,7 @@ BUILD_SCRIPT_ARGS=$@
 
 pushd ${MIBENCH_HOME} > /dev/null
 
-benches="basicmath bitcount qsort susan dijkstra patricia sytingsearch rijnadel sha FFT" 
+benches="basicmath bitcount qsort susan dijkstra patricia stringsearch sha FFT" 
 
 function exists_in_list() {
   benches=$1

@@ -11,7 +11,7 @@ MAX_REG=$4
 
 pushd ${MIBENCH_HOME} > /dev/null
 
-benches="basicmath bitcount qsort susan dijkstra patricia stringsearch rijndael sha FFT" 
+benches="basicmath bitcount qsort susan dijkstra patricia stringsearch sha FFT" 
 
 function exists_in_list() {
   benches=$1

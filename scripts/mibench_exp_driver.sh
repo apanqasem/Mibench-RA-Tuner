@@ -4,7 +4,7 @@ RUN_SCRIPT=$2
 
 pushd ${MIBENCH_HOME} > /dev/null
 
-benches="basicmath bitcount qsort susan dijkstra patricia sytingsearch rijnadel sha FFT"
+benches="basicmath bitcount qsort susan dijkstra patricia sytingsearch sha FFT"
 
 mibench_run_config_file="runme_large.sh"
 

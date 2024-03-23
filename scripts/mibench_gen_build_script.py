@@ -55,7 +55,6 @@ def gen_run_script():
    
 def gen_build_commands ():
 #   opt_flag_clean = opt_flag.strip('-')
-#   build_script_filename = "build_script_" + opt_flag_clean  + "_" + RA + "_" + MAX_REG + ".sh"
    build_script_filename = "build_script.sh"
    outfile = open(build_script_filename, "w")
    outfile.write("#!/bin/bash\n")
@@ -67,6 +66,7 @@ def gen_build_commands ():
    
    srcs_master = []
    target = ""
+   target_i = 0
    for srcs in all_src_file_lists:
       base_filenames = []
       for src in srcs:
@@ -79,7 +79,8 @@ def gen_build_commands ():
             print_compile_commands(src, outfile)
             srcs_master.append(src)
       if target == "":
-         print_link_command(base_filenames, targets[0], outfile)   
+         print_link_command(base_filenames, targets[target_i], outfile)   
+         target_i = target_i + 1
       else:
          print_link_command(base_filenames, target, outfile)   
 

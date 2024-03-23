@@ -4,7 +4,7 @@ RA=$2
 MAX_REG=$3
 
 
-source /home/Faculty/aq10/reg_alloc/llc_disable_flags.sh
+source /home/Faculty/aq10/mibench/scripts/llc_disable_flags.sh
 
 clang -c -emit-llvm  ${opt_flag} -mllvm -vectorize-loops=0 bitcnt_1.c
 opt ${opt_flag} -vectorize-loops=0 -enable-new-pm=0 bitcnt_1.bc > bitcnt_1_opt.bc
