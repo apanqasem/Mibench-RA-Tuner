@@ -1,0 +1,9 @@
+basicmath,-O1,basic,32,2.905
+bitcount,-O1,basic,32,1.262
+qsort,-O1,basic,32,0.608
+susan,-O1,basic,32,0.955
+dijkstra,-O1,basic,32,0.513
+patricia,-O1,basic,32,0.972
+stringsearch,-O1,basic,32,0.039
+sha,-O1,basic,32,0.349
+FFT,-O1,basic,32,1.185

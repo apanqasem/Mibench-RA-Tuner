@@ -4,7 +4,7 @@ RUN_SCRIPT=$2
 
 pushd ${MIBENCH_HOME} > /dev/null
 
-benches="basicmath bitcount qsort susan dijkstra patricia sytingsearch sha FFT"
+benches="basicmath bitcount qsort susan dijkstra patricia stringsearch sha FFT"
 
 mibench_run_config_file="runme_large.sh"
 
@@ -24,8 +24,8 @@ function exists_in_list() {
 reps=20
 
 opt_flags="-O1"
-ras="basic greedy"
-max_regs="4 8 16"
+ras="basic" #  greedy"
+max_regs="32" #  8 16"
 for domain in `ls`; do
   if [ -d $domain ]; then
 #    echo $domain
@@ -36,9 +36,14 @@ for domain in `ls`; do
 				 for opt in ${opt_flags}; do 
 					 for ra in ${ras}; do 
 						 for max_reg in ${max_regs}; do 
-							 ./${BUILD_SCRIPT} ${opt} ${ra} ${max_reg}  2> /dev/null
+							 if [ $bench = basicmath ]; then 
+								 ./${BUILD_SCRIPT} ${opt} ${ra} ${max_reg}  2> /dev/null
+							 else
+#								 max_reg=3
+								 ./${BUILD_SCRIPT} ${opt} ${ra} ${max_reg} 2> /dev/null
+							 fi
 							 runtime=`${RUN_SCRIPT} . ${reps}`
-							 echo "$bench ${opt} ${ra} ${max_reg} ${runtime}"
+							 echo "$bench,${opt},${ra},${max_reg},${runtime}"
 						 done
 					 done
 				 done

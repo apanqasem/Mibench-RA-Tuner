@@ -25,7 +25,7 @@ bench_name = bench_path.split("/")[-1]
 opt_flags = "-O1"
 opt_flags_clean = opt_flags.strip('-')
 RA = "basic"
-max_reg = 4
+max_reg = 16
 
 csv_log_filename = bench_name + "_" + search + "_" + str(max_iters) + "_" + opt_flags_clean + "_" + RA + "_" + str(max_reg) + ".csv"
 
