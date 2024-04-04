@@ -52,7 +52,7 @@ def eval_search_point():
     return obj_metric
 
 def build_bench_with_search_point():
-    val = subprocess.check_output([build_script, bench_path, opt_flags, RA, str(max_reg)],
+    val = subprocess.check_output([build_script, bench_path, opt_flags, RA, str(max_reg), str(0.0)],
                                    text=True)
     return val 
 
