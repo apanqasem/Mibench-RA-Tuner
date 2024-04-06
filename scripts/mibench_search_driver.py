@@ -25,7 +25,7 @@ bench_name = bench_path.split("/")[-1]
 opt_flags = "-O1"
 opt_flags_clean = opt_flags.strip('-')
 RA = "basic"
-max_reg = 4
+max_reg = 3
 
 csv_log_filename = bench_name + "_" + search + "_" + str(max_iters) + "_" + opt_flags_clean + "_" + RA + "_" + str(max_reg) + ".csv"
 
@@ -52,8 +52,12 @@ def eval_search_point():
     return obj_metric
 
 def build_bench_with_search_point():
-    val = subprocess.check_output([build_script, bench_path, opt_flags, RA, str(max_reg), str(0.0)],
-                                   text=True)
+    if [ bench_name == "basicmath" ]:
+        val = subprocess.check_output([build_script, bench_path, opt_flags, RA, str(4), str(0.0)],
+                                      text=True)
+    else: 
+        val = subprocess.check_output([build_script, bench_path, opt_flags, RA, str(max_reg), str(0.0)],
+                                      text=True)
     return val 
 
 def log_search_results(log_filename, data, meta_data):

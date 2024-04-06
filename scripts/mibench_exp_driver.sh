@@ -25,7 +25,7 @@ reps=20
 
 opt_flags="-O1"
 ras="basic" #  greedy"
-max_regs="32" #  8 16"
+max_regs="4" #  8 16"
 for domain in `ls`; do
   if [ -d $domain ]; then
 #    echo $domain
