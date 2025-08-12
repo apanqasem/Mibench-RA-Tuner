@@ -10,6 +10,8 @@ source /home/Faculty/aq10/mibench/scripts/llc_disable_flags.sh
 ${LLVM_PATH}/clang -c -emit-llvm  ${opt_flag} -mllvm -vectorize-loops=0 -Wno-implicit-int  -Wno-implicit-function-declaration bitcnt_1.c
 ${LLVM_PATH}/opt ${opt_flag} -vectorize-loops=0 bitcnt_1.bc > bitcnt_1_opt.bc
 ${LLVM_PATH}/llc ${opt_flag} ${LLC_DISABLE_FLAGS[@]} -regalloc=${RA} --stress-regalloc=${MAX_REG} --spill-threshold=${THRESHOLD} bitcnt_1_opt.bc
+#echo "${LLVM_PATH}/llc ${opt_flag} ${LLC_DISABLE_FLAGS[@]} -regalloc=${RA} --stress-regalloc=${MAX_REG} --spill-threshold=${THRESHOLD} bitcnt_1_opt.bc"
+
 
 ${LLVM_PATH}/clang -c -emit-llvm  ${opt_flag} -mllvm -vectorize-loops=0 -Wno-implicit-int  -Wno-implicit-function-declaration bitcnt_2.c
 ${LLVM_PATH}/opt ${opt_flag} -vectorize-loops=0 bitcnt_2.bc > bitcnt_2_opt.bc

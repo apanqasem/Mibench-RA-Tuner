@@ -20,6 +20,7 @@ next_eval_point_filename="llc_disable_flags.sh"
 
 run_script="./mibench_run_script.sh"
 build_script="./mibench_build_script.sh"
+clean_script="./mibench_clean.sh"
 bench_name = bench_path.split("/")[-1] 
 
 opt_flags = "-O1"
@@ -60,6 +61,12 @@ def build_bench_with_search_point():
                                       text=True)
     return val 
 
+
+def clean():
+        val = subprocess.check_output([clean_script, bench_path],
+                                      text=True)
+    
+
 def log_search_results(log_filename, data, meta_data):
     with open(log_filename, 'w', newline='') as logfile: 
         csv_writer = csv.writer(logfile, delimiter=',')
@@ -82,6 +89,7 @@ def random_search(ss, max_iters):
             val = random.randint(0, 1)
             point.append(val)
         print_search_point_for_eval(point, ss)
+        clean()
         ret_val = str(build_bench_with_search_point())
         obj_metric = float(eval_search_point())
         search_data.append(search_data_row(point, obj_metric))

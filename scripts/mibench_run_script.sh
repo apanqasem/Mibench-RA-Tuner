@@ -5,6 +5,7 @@ reps=$2
 
 pushd $path > /dev/null
 
+
 source xen_config.sh
 
 total_runtime=0
