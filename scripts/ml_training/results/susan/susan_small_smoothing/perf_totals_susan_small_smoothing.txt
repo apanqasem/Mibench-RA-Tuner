@@ -1,0 +1,12 @@
+
+ Performance counter stats for 'bash -c exec ./susan input_small.pgm output_small.smoothing.pgm -s':
+
+         8,137,810      L1-dcache-loads                                             
+           104,298      L1-dcache-load-misses     #    1.28% of all L1-dcache accesses
+
+       0.008460395 seconds time elapsed
+
+       0.004301000 seconds user
+       0.004301000 seconds sys
+
+

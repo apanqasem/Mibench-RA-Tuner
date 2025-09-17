@@ -1,0 +1,12 @@
+
+ Performance counter stats for 'bash -c exec ./fft 8 32768 -i > output_large.inv.txt':
+
+        59,812,397      L1-dcache-loads                                             
+           350,590      L1-dcache-load-misses     #    0.59% of all L1-dcache accesses
+
+       0.034859927 seconds time elapsed
+
+       0.027231000 seconds user
+       0.007780000 seconds sys
+
+

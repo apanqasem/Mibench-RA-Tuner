@@ -1,0 +1,12 @@
+
+ Performance counter stats for 'bash -c exec ./qsort_large input_large.dat > output_large.txt':
+
+        86,661,667      L1-dcache-loads                                             
+           878,822      L1-dcache-load-misses     #    1.01% of all L1-dcache accesses
+
+       0.048754914 seconds time elapsed
+
+       0.044766000 seconds user
+       0.004069000 seconds sys
+
+

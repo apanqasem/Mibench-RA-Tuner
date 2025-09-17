@@ -1,0 +1,12 @@
+
+ Performance counter stats for 'bash -c exec ./dijkstra_small input.dat > output_small.dat':
+
+        16,486,564      L1-dcache-loads                                             
+           200,862      L1-dcache-load-misses     #    1.22% of all L1-dcache accesses
+
+       0.017137599 seconds time elapsed
+
+       0.017236000 seconds user
+       0.000000000 seconds sys
+
+

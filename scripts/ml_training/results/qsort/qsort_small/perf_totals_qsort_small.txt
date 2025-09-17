@@ -1,0 +1,12 @@
+
+ Performance counter stats for 'bash -c exec ./qsort_small input_small.dat > output_small.txt':
+
+        13,159,765      L1-dcache-loads                                             
+           515,751      L1-dcache-load-misses     #    3.92% of all L1-dcache accesses
+
+       0.017128298 seconds time elapsed
+
+       0.000000000 seconds user
+       0.017251000 seconds sys
+
+

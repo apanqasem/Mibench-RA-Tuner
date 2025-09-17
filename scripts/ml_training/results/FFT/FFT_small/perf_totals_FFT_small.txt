@@ -1,0 +1,12 @@
+
+ Performance counter stats for 'bash -c exec ./fft 4 4096 > output_small.txt':
+
+        13,025,806      L1-dcache-loads                                             
+           108,124      L1-dcache-load-misses     #    0.83% of all L1-dcache accesses
+
+       0.010160063 seconds time elapsed
+
+       0.006874000 seconds user
+       0.003437000 seconds sys
+
+

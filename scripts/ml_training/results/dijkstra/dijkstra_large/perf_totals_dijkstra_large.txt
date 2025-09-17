@@ -1,0 +1,12 @@
+
+ Performance counter stats for 'bash -c exec ./dijkstra_large input.dat > output_large.dat':
+
+        62,861,994      L1-dcache-loads                                             
+           629,802      L1-dcache-load-misses     #    1.00% of all L1-dcache accesses
+
+       0.052230452 seconds time elapsed
+
+       0.040316000 seconds user
+       0.012094000 seconds sys
+
+

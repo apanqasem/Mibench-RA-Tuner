@@ -1,0 +1,265 @@
+<?xml version="1.0"?>
+<!DOCTYPE HPCToolkitStructure [
+<!-- ******************************************************************** -->
+<!-- HPCToolkit Structure DTD                                             -->
+<!-- Version 4.9                                                          -->
+<!-- ******************************************************************** -->
+
+<!ELEMENT HPCToolkitStructure (LM)*>
+<!ATTLIST HPCToolkitStructure
+        version CDATA #REQUIRED
+        i       CDATA #REQUIRED
+        n       CDATA #IMPLIED>
+  <!-- Load module: -->
+  <!--   (i)d: unique identifier for cross referencing -->
+  <!--   (n)ame -->
+  <!--   (l)ine range: "beg-end" (inclusive range) -->
+  <!--   (v)ma-range-set: "{[beg-end), [beg-end)...}" -->
+  <!--   (t)arget: target function address -->
+  <!--   (d)evice: device name -->
+  <!ELEMENT LM (F|P)*>
+  <!ATTLIST LM
+        i CDATA #REQUIRED
+        n CDATA #REQUIRED
+        has-calls CDATA #REQUIRED
+        v CDATA #IMPLIED>
+  <!-- File: -->
+  <!ELEMENT F (P|L|S)*>
+  <!ATTLIST F
+        i CDATA #REQUIRED
+        n CDATA #REQUIRED>
+  <!-- Procedure: ln=link name (if different than name) -->
+  <!ELEMENT P (P|A|L|S|C)*>
+  <!ATTLIST P
+        i  CDATA #REQUIRED
+        n  CDATA #REQUIRED
+        ln CDATA #IMPLIED
+        l  CDATA #IMPLIED
+        s  CDATA #IMPLIED
+        v  CDATA #IMPLIED>
+  <!-- Alien: (f)ilename -->
+  <!ELEMENT A (A|L|S|C)*>
+  <!ATTLIST A
+        i CDATA #REQUIRED
+        f CDATA #IMPLIED
+        n CDATA #IMPLIED
+        ln CDATA #IMPLIED
+        l CDATA #IMPLIED
+        v CDATA #IMPLIED>
+  <!-- Loop -->
+  <!ELEMENT L (A|L|S|C)*>
+  <!ATTLIST L
+        i CDATA #REQUIRED
+        l CDATA #REQUIRED
+        f CDATA #IMPLIED
+        v CDATA #IMPLIED>
+  <!-- Statement -->
+  <!ELEMENT S EMPTY>
+  <!ATTLIST S
+        i CDATA #REQUIRED
+        l CDATA #REQUIRED
+        v CDATA #IMPLIED>
+  <!-- Callsite (a special Statement) -->
+  <!ELEMENT C (C)*>
+  <!ATTLIST C
+        i CDATA #REQUIRED
+        l CDATA #REQUIRED
+        v CDATA #IMPLIED
+        t CDATA #IMPLIED
+        d CDATA #IMPLIED>
+]>
+<HPCToolkitStructure i="0" version="4.9" n="">
+<LM i="2" n="/home/Students/ghf7/spack/opt/spack/linux-zen3/hpctoolkit-2024.01.1-jq5fy545juqznjphsbbvy4xsm2g6w2q3/lib/hpctoolkit/libhpcrun_audit.so.0.0.0" has-calls="0" v="{}">
+<F i="3" n="[libhpcrun_audit.so.0.0.0]">
+<P i="4" n="_init [libhpcrun_audit.so.0.0.0]" ln="_init" l="0" v="{[0x2000-0x2001)}">
+<S i="5" l="0" v="{[0x2000-0x201b)}"/>
+</P>
+<P i="6" n="targ21a0@plt [libhpcrun_audit.so.0.0.0]" ln="targ21a0@plt" l="0" v="{[0x21a0-0x21a1)}">
+<S i="7" l="0" v="{[0x21a0-0x21b0)}"/>
+</P>
+<P i="8" n="getenv@plt [libhpcrun_audit.so.0.0.0]" ln="getenv@plt" l="0" v="{[0x21b0-0x21b1)}">
+<S i="9" l="0" v="{[0x21b0-0x21c0)}"/>
+</P>
+<P i="10" n="dlerror@plt [libhpcrun_audit.so.0.0.0]" ln="dlerror@plt" l="0" v="{[0x21c0-0x21c1)}">
+<S i="11" l="0" v="{[0x21c0-0x21d0)}"/>
+</P>
+<P i="12" n="free@plt [libhpcrun_audit.so.0.0.0]" ln="free@plt" l="0" v="{[0x21d0-0x21d1)}">
+<S i="13" l="0" v="{[0x21d0-0x21e0)}"/>
+</P>
+<P i="14" n="abort@plt [libhpcrun_audit.so.0.0.0]" ln="abort@plt" l="0" v="{[0x21e0-0x21e1)}">
+<S i="15" l="0" v="{[0x21e0-0x21f0)}"/>
+</P>
+<P i="16" n="strncmp@plt [libhpcrun_audit.so.0.0.0]" ln="strncmp@plt" l="0" v="{[0x21f0-0x21f1)}">
+<S i="17" l="0" v="{[0x21f0-0x2200)}"/>
+</P>
+<P i="18" n="__stack_chk_fail@plt [libhpcrun_audit.so.0.0.0]" ln="__stack_chk_fail@plt" l="0" v="{[0x2200-0x2201)}">
+<S i="19" l="0" v="{[0x2200-0x2210)}"/>
+</P>
+<P i="20" n="dladdr@plt [libhpcrun_audit.so.0.0.0]" ln="dladdr@plt" l="0" v="{[0x2210-0x2211)}">
+<S i="21" l="0" v="{[0x2210-0x2220)}"/>
+</P>
+<P i="22" n="dup@plt [libhpcrun_audit.so.0.0.0]" ln="dup@plt" l="0" v="{[0x2220-0x2221)}">
+<S i="23" l="0" v="{[0x2220-0x2230)}"/>
+</P>
+<P i="24" n="memset@plt [libhpcrun_audit.so.0.0.0]" ln="memset@plt" l="0" v="{[0x2230-0x2231)}">
+<S i="25" l="0" v="{[0x2230-0x2240)}"/>
+</P>
+<P i="26" n="close@plt [libhpcrun_audit.so.0.0.0]" ln="close@plt" l="0" v="{[0x2240-0x2241)}">
+<S i="27" l="0" v="{[0x2240-0x2250)}"/>
+</P>
+<P i="28" n="strcmp@plt [libhpcrun_audit.so.0.0.0]" ln="strcmp@plt" l="0" v="{[0x2250-0x2251)}">
+<S i="29" l="0" v="{[0x2250-0x2260)}"/>
+</P>
+<P i="30" n="dlopen@plt [libhpcrun_audit.so.0.0.0]" ln="dlopen@plt" l="0" v="{[0x2260-0x2261)}">
+<S i="31" l="0" v="{[0x2260-0x2270)}"/>
+</P>
+<P i="32" n="realpath@plt [libhpcrun_audit.so.0.0.0]" ln="realpath@plt" l="0" v="{[0x2270-0x2271)}">
+<S i="33" l="0" v="{[0x2270-0x2280)}"/>
+</P>
+<P i="34" n="malloc@plt [libhpcrun_audit.so.0.0.0]" ln="malloc@plt" l="0" v="{[0x2280-0x2281)}">
+<S i="35" l="0" v="{[0x2280-0x2290)}"/>
+</P>
+<P i="36" n="getauxval@plt [libhpcrun_audit.so.0.0.0]" ln="getauxval@plt" l="0" v="{[0x2290-0x2291)}">
+<S i="37" l="0" v="{[0x2290-0x22a0)}"/>
+</P>
+<P i="38" n="mprotect@plt [libhpcrun_audit.so.0.0.0]" ln="mprotect@plt" l="0" v="{[0x22a0-0x22a1)}">
+<S i="39" l="0" v="{[0x22a0-0x22b0)}"/>
+</P>
+<P i="40" n="open@plt [libhpcrun_audit.so.0.0.0]" ln="open@plt" l="0" v="{[0x22b0-0x22b1)}">
+<S i="41" l="0" v="{[0x22b0-0x22c0)}"/>
+</P>
+<P i="42" n="dladdr1@plt [libhpcrun_audit.so.0.0.0]" ln="dladdr1@plt" l="0" v="{[0x22c0-0x22c1)}">
+<S i="43" l="0" v="{[0x22c0-0x22d0)}"/>
+</P>
+<P i="44" n="dlsym@plt [libhpcrun_audit.so.0.0.0]" ln="dlsym@plt" l="0" v="{[0x22d0-0x22d1)}">
+<S i="45" l="0" v="{[0x22d0-0x22e0)}"/>
+</P>
+<P i="46" n="pread@plt [libhpcrun_audit.so.0.0.0]" ln="pread@plt" l="0" v="{[0x22e0-0x22e1)}">
+<S i="47" l="0" v="{[0x22e0-0x22f0)}"/>
+</P>
+<P i="48" n="getpagesize@plt [libhpcrun_audit.so.0.0.0]" ln="getpagesize@plt" l="0" v="{[0x22f0-0x22f1)}">
+<S i="49" l="0" v="{[0x22f0-0x2300)}"/>
+</P>
+<P i="50" n="fwrite@plt [libhpcrun_audit.so.0.0.0]" ln="fwrite@plt" l="0" v="{[0x2300-0x2301)}">
+<S i="51" l="0" v="{[0x2300-0x2310)}"/>
+</P>
+<P i="52" n="__fprintf_chk@plt [libhpcrun_audit.so.0.0.0]" ln="__fprintf_chk@plt" l="0" v="{[0x2310-0x2311)}">
+<S i="53" l="0" v="{[0x2310-0x2320)}"/>
+</P>
+<P i="54" n="complete_object.cold [libhpcrun_audit.so.0.0.0]" ln="complete_object.cold" l="0" v="{[0x2320-0x2321)}">
+<S i="55" l="0" v="{[0x2320-0x2325)}"/>
+</P>
+<P i="56" n="fetch_hdrs.cold [libhpcrun_audit.so.0.0.0]" ln="fetch_hdrs.cold" l="0" v="{[0x2325-0x2326)}">
+<S i="57" l="0" v="{[0x2325-0x232a)}"/>
+</P>
+<P i="58" n="mainlib_connected.cold [libhpcrun_audit.so.0.0.0]" ln="mainlib_connected.cold" l="0" v="{[0x232a-0x232b)}">
+<S i="59" l="0" v="{[0x232a-0x232f)}"/>
+</P>
+<P i="60" n="la_objopen.cold [libhpcrun_audit.so.0.0.0]" ln="la_objopen.cold" l="0" v="{[0x232f-0x2330)}">
+<S i="61" l="0" v="{[0x232f-0x2334)}"/>
+</P>
+<P i="62" n="dl_iterate_phdr.cold [libhpcrun_audit.so.0.0.0]" ln="dl_iterate_phdr.cold" l="0" v="{[0x2334-0x2335)}">
+<S i="63" l="0" v="{[0x2334-0x233a)}"/>
+</P>
+<P i="64" n="init [libhpcrun_audit.so.0.0.0]" ln="init" l="0" v="{[0x2340-0x2341)}">
+<S i="65" l="0" v="{[0x2340-0x2356)}"/>
+</P>
+<P i="66" n="deregister_tm_clones [libhpcrun_audit.so.0.0.0]" ln="deregister_tm_clones" l="0" v="{[0x2360-0x2361)}">
+<S i="67" l="0" v="{[0x2360-0x2390)}"/>
+</P>
+<P i="68" n="register_tm_clones [libhpcrun_audit.so.0.0.0]" ln="register_tm_clones" l="0" v="{[0x2390-0x2391)}">
+<S i="69" l="0" v="{[0x2390-0x23d0)}"/>
+</P>
+<P i="70" n="__do_global_dtors_aux [libhpcrun_audit.so.0.0.0]" ln="__do_global_dtors_aux" l="0" v="{[0x23d0-0x23d1)}">
+<S i="71" l="0" v="{[0x23d0-0x2410)}"/>
+</P>
+<P i="72" n="frame_dummy [libhpcrun_audit.so.0.0.0]" ln="frame_dummy" l="0" v="{[0x2410-0x2411)}">
+<S i="73" l="0" v="{[0x2410-0x2420)}"/>
+</P>
+<P i="74" n="open_object [libhpcrun_audit.so.0.0.0]" ln="open_object" l="0" v="{[0x2420-0x2421)}">
+<S i="75" l="0" v="{[0x2420-0x24df)}"/>
+</P>
+<P i="76" n="complete_object [libhpcrun_audit.so.0.0.0]" ln="complete_object" l="0" v="{[0x24e0-0x24e1)}">
+<S i="77" l="0" v="{[0x24e0-0x2530) [0x2570-0x25a0) [0x25bd-0x263e)}"/>
+<L i="78" l="0" f="[libhpcrun_audit.so.0.0.0]" v="{[0x253e-0x253f)}">
+<S i="79" l="0" v="{[0x2530-0x2570) [0x25a0-0x25bd)}"/>
+</L>
+</P>
+<P i="80" n="optimize_object_plt [libhpcrun_audit.so.0.0.0]" ln="optimize_object_plt" l="0" v="{[0x2640-0x2641)}">
+<S i="81" l="0" v="{[0x2640-0x2690) [0x26a7-0x2710) [0x272f-0x27b0) [0x27fe-0x2929)}"/>
+<L i="82" l="0" f="[libhpcrun_audit.so.0.0.0]" v="{[0x26a1-0x26a2)}">
+<S i="83" l="0" v="{[0x2690-0x26a7)}"/>
+</L>
+<L i="84" l="0" f="[libhpcrun_audit.so.0.0.0]" v="{[0x2710-0x2711)}">
+<S i="85" l="0" v="{[0x2710-0x272f) [0x27b0-0x27fe)}"/>
+</L>
+</P>
+<P i="86" n="la_version [libhpcrun_audit.so.0.0.0]" ln="la_version" l="0" v="{[0x2930-0x2931)}">
+<S i="87" l="0" v="{[0x2930-0x29a0) [0x29b7-0x2a10) [0x2a1e-0x2a50) [0x2a8c-0x2b86)}"/>
+<L i="88" l="0" f="[libhpcrun_audit.so.0.0.0]" v="{[0x29b1-0x29b2)}">
+<S i="89" l="0" v="{[0x29a0-0x29b7)}"/>
+</L>
+<L i="90" l="0" f="[libhpcrun_audit.so.0.0.0]" v="{[0x2a10-0x2a11)}">
+<S i="91" l="0" v="{[0x2a10-0x2a1e)}"/>
+</L>
+<L i="92" l="0" f="[libhpcrun_audit.so.0.0.0]" v="{[0x2a50-0x2a51)}">
+<S i="93" l="0" v="{[0x2a50-0x2a8c)}"/>
+</L>
+</P>
+<P i="94" n="mainlib_disconnect [libhpcrun_audit.so.0.0.0]" ln="mainlib_disconnect" l="0" v="{[0x2b90-0x2b91)}">
+<S i="95" l="0" v="{[0x2b90-0x2be0)}"/>
+</P>
+<P i="96" n="fetch_hdrs [libhpcrun_audit.so.0.0.0]" ln="fetch_hdrs" l="0" v="{[0x2be0-0x2be1)}">
+<S i="97" l="0" v="{[0x2be0-0x2ce0) [0x2d04-0x2db0) [0x2e1d-0x2fab)}"/>
+<L i="98" l="0" f="[libhpcrun_audit.so.0.0.0]" v="{[0x2cef-0x2cf0)}">
+<S i="99" l="0" v="{[0x2ce0-0x2d04)}"/>
+</L>
+<L i="100" l="0" f="[libhpcrun_audit.so.0.0.0]" v="{[0x2db0-0x2db1)}">
+<S i="101" l="0" v="{[0x2db0-0x2de0) [0x2e04-0x2e1d)}"/>
+<L i="102" l="0" f="[libhpcrun_audit.so.0.0.0]" v="{[0x2de0-0x2de1)}">
+<S i="103" l="0" v="{[0x2de0-0x2e04)}"/>
+</L>
+</L>
+</P>
+<P i="104" n="mainlib_connected [libhpcrun_audit.so.0.0.0]" ln="mainlib_connected" l="0" v="{[0x2fb0-0x2fb1)}">
+<S i="105" l="0" v="{[0x2fb0-0x3020) [0x3094-0x3110) [0x3119-0x3402)}"/>
+<L i="106" l="0" f="[libhpcrun_audit.so.0.0.0]" v="{[0x303f-0x3040)}">
+<S i="107" l="0" v="{[0x3020-0x3094) [0x3110-0x3119)}"/>
+</L>
+</P>
+<P i="108" n="la_objopen [libhpcrun_audit.so.0.0.0]" ln="la_objopen" l="0" v="{[0x3410-0x3411)}">
+<S i="109" l="0" v="{[0x3410-0x3570) [0x35a5-0x3690) [0x36b2-0x36f4)}"/>
+<L i="110" l="0" f="[libhpcrun_audit.so.0.0.0]" v="{[0x3599-0x359a)}">
+<S i="111" l="0" v="{[0x3570-0x35a5)}"/>
+</L>
+<L i="112" l="0" f="[libhpcrun_audit.so.0.0.0]" v="{[0x3694-0x3695)}">
+<S i="113" l="0" v="{[0x3690-0x36b2)}"/>
+</L>
+</P>
+<P i="114" n="la_symbind32 [libhpcrun_audit.so.0.0.0]" ln="la_symbind32" l="0" v="{[0x3700-0x3701)}">
+<S i="115" l="0" v="{[0x3700-0x372a)}"/>
+</P>
+<P i="116" n="la_symbind64 [libhpcrun_audit.so.0.0.0]" ln="la_symbind64" l="0" v="{[0x3730-0x3731)}">
+<S i="117" l="0" v="{[0x3730-0x375b)}"/>
+</P>
+<P i="118" n="la_activity [libhpcrun_audit.so.0.0.0]" ln="la_activity" l="0" v="{[0x3760-0x3761)}">
+<S i="119" l="0" v="{[0x3760-0x38ce)}"/>
+</P>
+<P i="120" n="la_objclose [libhpcrun_audit.so.0.0.0]" ln="la_objclose" l="0" v="{[0x38d0-0x38d1)}">
+<S i="121" l="0" v="{[0x38d0-0x3a9a)}"/>
+</P>
+<P i="122" n="hpcrun_bind_v [libhpcrun_audit.so.0.0.0]" ln="hpcrun_bind_v" l="0" v="{[0x3aa0-0x3aa1)}">
+<S i="123" l="0" v="{[0x3aa0-0x3ae0) [0x3b3e-0x3b50) [0x3b5e-0x3b9a)}"/>
+<L i="124" l="0" f="[libhpcrun_audit.so.0.0.0]" v="{[0x3ae0-0x3ae1)}">
+<S i="125" l="0" v="{[0x3ae0-0x3b3e) [0x3b50-0x3b5e)}"/>
+</L>
+</P>
+<P i="126" n="dl_iterate_phdr [libhpcrun_audit.so.0.0.0]" ln="dl_iterate_phdr" l="0" v="{[0x3ba0-0x3ba1)}">
+<S i="127" l="0" v="{[0x3ba0-0x3bb9)}"/>
+</P>
+<P i="128" n="_fini [libhpcrun_audit.so.0.0.0]" ln="_fini" l="0" v="{[0x3bbc-0x3bbd)}">
+<S i="129" l="0" v="{[0x3bbc-0x3bc9)}"/>
+</P>
+</F>
+</LM>
+</HPCToolkitStructure>

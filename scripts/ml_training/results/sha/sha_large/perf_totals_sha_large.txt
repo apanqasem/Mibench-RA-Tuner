@@ -1,0 +1,12 @@
+
+ Performance counter stats for 'bash -c exec ./sha input_large.asc > output_large.txt':
+
+        14,467,961      L1-dcache-loads                                             
+           214,827      L1-dcache-load-misses     #    1.48% of all L1-dcache accesses
+
+       0.031241933 seconds time elapsed
+
+       0.027433000 seconds user
+       0.003919000 seconds sys
+
+

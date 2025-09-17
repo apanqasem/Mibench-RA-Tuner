@@ -1,0 +1,12 @@
+
+ Performance counter stats for 'bash -c exec ./susan input_small.pgm output_small.edges.pgm -e':
+
+         3,749,915      L1-dcache-loads                                             
+            81,831      L1-dcache-load-misses     #    2.18% of all L1-dcache accesses
+
+       0.006171693 seconds time elapsed
+
+       0.006272000 seconds user
+       0.000000000 seconds sys
+
+

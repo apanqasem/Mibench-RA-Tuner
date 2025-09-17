@@ -1,0 +1,12 @@
+
+ Performance counter stats for 'bash -c exec ./search_large > output_large.txt':
+
+         3,708,957      L1-dcache-loads                                             
+            78,502      L1-dcache-load-misses     #    2.12% of all L1-dcache accesses
+
+       0.006514360 seconds time elapsed
+
+       0.006306000 seconds user
+       0.000000000 seconds sys
+
+

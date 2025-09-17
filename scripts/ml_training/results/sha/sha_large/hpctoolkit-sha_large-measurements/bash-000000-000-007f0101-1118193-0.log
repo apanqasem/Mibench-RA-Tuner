@@ -1,0 +1,18 @@
+fnbounds: /home/Students/ghf7/spack/opt/spack/linux-zen3/hpctoolkit-2024.01.1-jq5fy545juqznjphsbbvy4xsm2g6w2q3/libexec/hpctoolkit/hpcfnbounds
+[1118193, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1118193, 0]: NULL (0): ip = 0x7fce3501ae5e (0x29e5e), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1118193, 0]: NULL (0): ip = 0x7fce3526320c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1118193, 0]: NULL (0): ip = 0x56428959df14 (0x32f14), load module = /usr/bin/bash | lip 
+[1118193, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1118193, 0]: -- end backtrace ------------------------------------
+
+MEMORY: segment size: 4.0 meg, num segments: 2, total allocation: 8.0 meg, reclaims: 0
+MEMORY: total freeable: 0.0 meg, total non-freeable: 0.4 meg, malloc failures: 0
+UNWIND ANOMALIES: total: 31 errant: 1, total-frames: 90, total-libunwind-fails: 0
+ACC SUMMARY:
+         accelerator trace records: 0 (processed: 0, dropped: 0)
+         accelerator samples: 0 (recorded: 0, dropped: 0)
+SAMPLE ANOMALIES: blocks: 15 (async: 15, dlopen: 0), errors: 1 (segv: 0, soft: 1)
+SUMMARY: samples: 31 (recorded: 16, blocked: 15, errant: 1, trolled: 0, yielded: 0),
+         frames: 90 (trolled: 0)
+         intervals: 1048 (suspicious: 0)

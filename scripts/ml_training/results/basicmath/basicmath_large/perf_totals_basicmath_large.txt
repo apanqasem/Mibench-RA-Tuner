@@ -1,0 +1,12 @@
+
+ Performance counter stats for 'bash -c exec ./basicmath_large > output_large.txt':
+
+       466,073,424      L1-dcache-loads                                             
+         1,042,184      L1-dcache-load-misses     #    0.22% of all L1-dcache accesses
+
+       0.172815739 seconds time elapsed
+
+       0.164875000 seconds user
+       0.008042000 seconds sys
+
+

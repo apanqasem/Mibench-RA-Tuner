@@ -1,0 +1,12 @@
+
+ Performance counter stats for './fft 4 4096':
+
+        10,850,457      L1-dcache-loads                                             
+            44,786      L1-dcache-load-misses     #    0.41% of all L1-dcache accesses
+
+       0.007568782 seconds time elapsed
+
+       0.007706000 seconds user
+       0.000000000 seconds sys
+
+

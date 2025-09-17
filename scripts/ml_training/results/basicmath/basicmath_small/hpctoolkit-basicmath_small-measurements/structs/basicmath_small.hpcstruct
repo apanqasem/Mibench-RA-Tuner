@@ -1,0 +1,263 @@
+<?xml version="1.0"?>
+<!DOCTYPE HPCToolkitStructure [
+<!-- ******************************************************************** -->
+<!-- HPCToolkit Structure DTD                                             -->
+<!-- Version 4.9                                                          -->
+<!-- ******************************************************************** -->
+
+<!ELEMENT HPCToolkitStructure (LM)*>
+<!ATTLIST HPCToolkitStructure
+        version CDATA #REQUIRED
+        i       CDATA #REQUIRED
+        n       CDATA #IMPLIED>
+  <!-- Load module: -->
+  <!--   (i)d: unique identifier for cross referencing -->
+  <!--   (n)ame -->
+  <!--   (l)ine range: "beg-end" (inclusive range) -->
+  <!--   (v)ma-range-set: "{[beg-end), [beg-end)...}" -->
+  <!--   (t)arget: target function address -->
+  <!--   (d)evice: device name -->
+  <!ELEMENT LM (F|P)*>
+  <!ATTLIST LM
+        i CDATA #REQUIRED
+        n CDATA #REQUIRED
+        has-calls CDATA #REQUIRED
+        v CDATA #IMPLIED>
+  <!-- File: -->
+  <!ELEMENT F (P|L|S)*>
+  <!ATTLIST F
+        i CDATA #REQUIRED
+        n CDATA #REQUIRED>
+  <!-- Procedure: ln=link name (if different than name) -->
+  <!ELEMENT P (P|A|L|S|C)*>
+  <!ATTLIST P
+        i  CDATA #REQUIRED
+        n  CDATA #REQUIRED
+        ln CDATA #IMPLIED
+        l  CDATA #IMPLIED
+        s  CDATA #IMPLIED
+        v  CDATA #IMPLIED>
+  <!-- Alien: (f)ilename -->
+  <!ELEMENT A (A|L|S|C)*>
+  <!ATTLIST A
+        i CDATA #REQUIRED
+        f CDATA #IMPLIED
+        n CDATA #IMPLIED
+        ln CDATA #IMPLIED
+        l CDATA #IMPLIED
+        v CDATA #IMPLIED>
+  <!-- Loop -->
+  <!ELEMENT L (A|L|S|C)*>
+  <!ATTLIST L
+        i CDATA #REQUIRED
+        l CDATA #REQUIRED
+        f CDATA #IMPLIED
+        v CDATA #IMPLIED>
+  <!-- Statement -->
+  <!ELEMENT S EMPTY>
+  <!ATTLIST S
+        i CDATA #REQUIRED
+        l CDATA #REQUIRED
+        v CDATA #IMPLIED>
+  <!-- Callsite (a special Statement) -->
+  <!ELEMENT C (C)*>
+  <!ATTLIST C
+        i CDATA #REQUIRED
+        l CDATA #REQUIRED
+        v CDATA #IMPLIED
+        t CDATA #IMPLIED
+        d CDATA #IMPLIED>
+]>
+<HPCToolkitStructure i="0" version="4.9" n="">
+<LM i="2" n="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/basicmath_small" has-calls="0" v="{}">
+<F i="3" n="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/basicmath_small.c">
+<P i="4" n="main" l="7" v="{[0x1140-0x1141)}">
+<S i="5" l="7" v="{[0x1140-0x1146) [0x114d-0x114f) [0x1156-0x1170)}"/>
+<S i="6" l="21" v="{[0x1146-0x114d) [0x117a-0x117f)}"/>
+<S i="7" l="23" v="{[0x1170-0x117a) [0x117f-0x11b2)}"/>
+<S i="8" l="24" v="{[0x114f-0x1156) [0x11b2-0x11bc)}"/>
+<S i="9" l="25" v="{[0x11bc-0x11ce)}"/>
+<S i="10" l="27" v="{[0x11ec-0x11f6)}"/>
+<S i="11" l="29" v="{[0x11f6-0x1229)}"/>
+<S i="12" l="30" v="{[0x1229-0x1233)}"/>
+<S i="13" l="31" v="{[0x1233-0x1245)}"/>
+<S i="14" l="33" v="{[0x1263-0x126d)}"/>
+<S i="15" l="34" v="{[0x126d-0x129c)}"/>
+<S i="16" l="35" v="{[0x129c-0x12a6)}"/>
+<S i="17" l="36" v="{[0x12a6-0x12b8)}"/>
+<S i="18" l="38" v="{[0x12d6-0x12e0)}"/>
+<S i="19" l="39" v="{[0x12e0-0x130c)}"/>
+<S i="20" l="40" v="{[0x130c-0x1316)}"/>
+<S i="21" l="41" v="{[0x1316-0x1328)}"/>
+<S i="22" l="43" v="{[0x1346-0x1357) [0x135e-0x1366)}"/>
+<S i="23" l="45" v="{[0x1357-0x135e) [0x1366-0x136b)}"/>
+<S i="24" l="59" v="{[0x1483-0x1496)}"/>
+<S i="25" l="61" v="{[0x1496-0x149d)}"/>
+<S i="26" l="69" v="{[0x14c5-0x14cd) [0x14d2-0x14d7)}"/>
+<S i="27" l="71" v="{[0x14d7-0x14f5)}"/>
+<S i="28" l="74" v="{[0x14cd-0x14d2) [0x14f5-0x1501)}"/>
+<S i="29" l="76" v="{[0x1501-0x1505)}"/>
+<S i="30" l="78" v="{[0x153d-0x1555)}"/>
+<S i="31" l="79" v="{[0x1555-0x1559)}"/>
+<S i="32" l="84" v="{[0x1591-0x15b7)}"/>
+<L i="33" l="25" f="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/basicmath_small.c" v="{[0x11ce-0x11cf)}">
+<S i="34" l="25" v="{[0x11dc-0x11e0) [0x11e5-0x11ec)}"/>
+<S i="35" l="26" v="{[0x11ce-0x11dc) [0x11e0-0x11e5)}"/>
+</L>
+<L i="36" l="31" f="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/basicmath_small.c" v="{[0x1245-0x1246)}">
+<S i="37" l="31" v="{[0x1253-0x1257) [0x125c-0x1263)}"/>
+<S i="38" l="32" v="{[0x1245-0x1253) [0x1257-0x125c)}"/>
+</L>
+<L i="39" l="36" f="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/basicmath_small.c" v="{[0x12b8-0x12b9)}">
+<S i="40" l="36" v="{[0x12c6-0x12ca) [0x12cf-0x12d6)}"/>
+<S i="41" l="37" v="{[0x12b8-0x12c6) [0x12ca-0x12cf)}"/>
+</L>
+<L i="42" l="41" f="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/basicmath_small.c" v="{[0x1328-0x1329)}">
+<S i="43" l="41" v="{[0x1336-0x133a) [0x133f-0x1346)}"/>
+<S i="44" l="42" v="{[0x1328-0x1336) [0x133a-0x133f)}"/>
+</L>
+<L i="45" l="45" f="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/basicmath_small.c" v="{[0x136b-0x136c)}">
+<S i="46" l="45" v="{[0x1464-0x1483)}"/>
+<S i="47" l="79" v="{[0x136b-0x137f)}"/>
+<L i="48" l="46" f="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/basicmath_small.c" v="{[0x137f-0x1380)}">
+<S i="49" l="46" v="{[0x1445-0x1464)}"/>
+<S i="50" l="79" v="{[0x137f-0x1398)}"/>
+<L i="51" l="47" f="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/basicmath_small.c" v="{[0x1398-0x1399)}">
+<S i="52" l="41" v="{[0x1398-0x13b0)}"/>
+<S i="53" l="47" v="{[0x1426-0x1445)}"/>
+<L i="54" l="48" f="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/basicmath_small.c" v="{[0x13b0-0x13b1)}">
+<S i="55" l="48" v="{[0x140f-0x1426)}"/>
+<S i="56" l="49" v="{[0x13b0-0x13d2)}"/>
+<S i="57" l="50" v="{[0x13d2-0x13dc)}"/>
+<S i="58" l="51" v="{[0x13dc-0x13e7)}"/>
+<S i="59" l="53" v="{[0x1405-0x140f)}"/>
+<L i="60" l="51" f="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/basicmath_small.c" v="{[0x13e7-0x13e8)}">
+<S i="61" l="51" v="{[0x13f5-0x13f9) [0x13fe-0x1405)}"/>
+<S i="62" l="52" v="{[0x13e7-0x13f5) [0x13f9-0x13fe)}"/>
+</L>
+</L>
+</L>
+</L>
+</L>
+<L i="63" l="61" f="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/basicmath_small.c" v="{[0x149d-0x149e)}">
+<S i="64" l="61" v="{[0x14b3-0x14b7) [0x14bc-0x14c5)}"/>
+<S i="65" l="63" v="{[0x149d-0x14a8)}"/>
+<S i="66" l="66" v="{[0x14a8-0x14b3) [0x14b7-0x14bc)}"/>
+</L>
+<L i="67" l="76" f="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/basicmath_small.c" v="{[0x1505-0x1506)}">
+<S i="68" l="76" v="{[0x152b-0x153d)}"/>
+<S i="69" l="77" v="{[0x1505-0x152b)}"/>
+</L>
+<L i="70" l="79" f="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/basicmath_small.c" v="{[0x1559-0x155a)}">
+<S i="71" l="79" v="{[0x157f-0x1591)}"/>
+<S i="72" l="80" v="{[0x1559-0x157f)}"/>
+</L>
+</P>
+</F>
+<F i="73" n="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/cubic.c">
+<P i="74" n="SolveCubic" l="18" v="{[0x16f0-0x16f1)}">
+<S i="75" l="18" v="{[0x16f0-0x16f4) [0x16f8-0x1700)}"/>
+<S i="76" l="19" v="{[0x16f4-0x16f8) [0x1700-0x170c) [0x1710-0x1724) [0x173a-0x1740)}"/>
+<S i="77" l="20" v="{[0x1724-0x173a)}"/>
+<S i="78" l="21" v="{[0x1740-0x1764)}"/>
+<S i="79" l="22" v="{[0x1764-0x177a)}"/>
+<S i="80" l="26" v="{[0x170c-0x1710) [0x177a-0x1786)}"/>
+<S i="81" l="28" v="{[0x1822-0x1828)}"/>
+<S i="82" l="29" v="{[0x1818-0x1822) [0x1828-0x1855) [0x185d-0x1863) [0x1988-0x19a0)}"/>
+<S i="83" l="30" v="{[0x1855-0x185d) [0x1863-0x18b9) [0x18bf-0x18c5) [0x18d3-0x18d6) [0x18db-0x18ea) [0x18ee-0x18f2) [0x18f6-0x190c) [0x191a-0x1923) [0x19a0-0x19e9) [0x19ef-0x1a01) [0x1a05-0x1a16)}"/>
+<S i="84" l="31" v="{[0x18b9-0x18bf) [0x18c5-0x18d3) [0x18d6-0x18db) [0x18ea-0x18ee) [0x18f2-0x18f6) [0x190c-0x191a) [0x19e9-0x19ef) [0x1a01-0x1a05) [0x1a16-0x1a47) [0x1a4d-0x1a65) [0x1a69-0x1a6c)}"/>
+<S i="85" l="32" v="{[0x1923-0x1960) [0x1a47-0x1a4d) [0x1a65-0x1a69) [0x1a6c-0x1a7c)}"/>
+<S i="86" l="36" v="{[0x1786-0x1790)}"/>
+<S i="87" l="37" v="{[0x1790-0x17d1) [0x196e-0x1988)}"/>
+<S i="88" l="38" v="{[0x17d1-0x17dd)}"/>
+<S i="89" l="39" v="{[0x17dd-0x17fd)}"/>
+<S i="90" l="40" v="{[0x17fd-0x180c)}"/>
+<S i="91" l="42" v="{[0x180c-0x1818) [0x1960-0x196e)}"/>
+</P>
+</F>
+<F i="92" n="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/isqrt.c">
+<P i="93" n="usqrt" l="46" v="{[0x1a80-0x1a81)}">
+<S i="94" l="46" v="{[0x1a80-0x1a8a)}"/>
+<S i="95" l="47" v="{[0x1a8a-0x1a8c)}"/>
+<S i="96" l="48" v="{[0x1a8c-0x1a90)}"/>
+<S i="97" l="65" v="{[0x1ac2-0x1ac3)}"/>
+<L i="98" l="53" f="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/isqrt.c" v="{[0x1a90-0x1a91)}">
+<S i="99" l="53" v="{[0x1ab9-0x1abf)}"/>
+<S i="100" l="55" v="{[0x1a90-0x1aa2)}"/>
+<S i="101" l="56" v="{[0x1aaa-0x1aad)}"/>
+<S i="102" l="57" v="{[0x1aa2-0x1aaa)}"/>
+<S i="103" l="58" v="{[0x1aad-0x1ab2)}"/>
+<S i="104" l="60" v="{[0x1ab2-0x1ab5)}"/>
+<S i="105" l="61" v="{[0x1ab5-0x1ab9)}"/>
+</L>
+<A i="106" l="64" f="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/isqrt.c" n="" v="{}">
+<A i="107" l="29" f="/usr/include/x86_64-linux-gnu/bits/string_fortified.h" n="memcpy" v="{}">
+<S i="108" l="29" v="{[0x1abf-0x1ac2)}"/>
+</A>
+</A>
+</P>
+</F>
+<F i="109" n="/home/Students/ghf7/mibench_ra_tune/automotive/basicmath/rad2deg.c">
+<P i="110" n="rad2deg" l="14" v="{[0x16b0-0x16b1)}">
+<S i="111" l="14" v="{[0x16b0-0x16b4)}"/>
+<S i="112" l="15" v="{[0x16b4-0x16c4)}"/>
+<S i="113" l="16" v="{[0x16c4-0x16c5)}"/>
+</P>
+<P i="114" n="deg2rad" l="19" v="{[0x16d0-0x16d1)}">
+<S i="115" l="19" v="{[0x16d0-0x16d4)}"/>
+<S i="116" l="20" v="{[0x16d4-0x16e4)}"/>
+<S i="117" l="21" v="{[0x16e4-0x16e5)}"/>
+</P>
+</F>
+<F i="118" n="[basicmath_small]">
+<P i="119" n="_init" l="0" v="{[0x1000-0x1001)}">
+<S i="120" l="0" v="{[0x1000-0x101b)}"/>
+</P>
+<P i="121" n="targ10b0@plt" l="0" v="{[0x10b0-0x10b1)}">
+<S i="122" l="0" v="{[0x10b0-0x10c0)}"/>
+</P>
+<P i="123" n="putchar@plt" l="0" v="{[0x10c0-0x10c1)}">
+<S i="124" l="0" v="{[0x10c0-0x10d0)}"/>
+</P>
+<P i="125" n="puts@plt" l="0" v="{[0x10d0-0x10d1)}">
+<S i="126" l="0" v="{[0x10d0-0x10e0)}"/>
+</P>
+<P i="127" n="pow@plt" l="0" v="{[0x10e0-0x10e1)}">
+<S i="128" l="0" v="{[0x10e0-0x10f0)}"/>
+</P>
+<P i="129" n="__stack_chk_fail@plt" l="0" v="{[0x10f0-0x10f1)}">
+<S i="130" l="0" v="{[0x10f0-0x1100)}"/>
+</P>
+<P i="131" n="printf@plt" l="0" v="{[0x1100-0x1101)}">
+<S i="132" l="0" v="{[0x1100-0x1110)}"/>
+</P>
+<P i="133" n="cos@plt" l="0" v="{[0x1110-0x1111)}">
+<S i="134" l="0" v="{[0x1110-0x1120)}"/>
+</P>
+<P i="135" n="acos@plt" l="0" v="{[0x1120-0x1121)}">
+<S i="136" l="0" v="{[0x1120-0x1130)}"/>
+</P>
+<P i="137" n="sqrt@plt" l="0" v="{[0x1130-0x1131)}">
+<S i="138" l="0" v="{[0x1130-0x1140)}"/>
+</P>
+<P i="139" n="_start" l="0" v="{[0x15c0-0x15c1)}">
+<S i="140" l="0" v="{[0x15c0-0x15e6)}"/>
+</P>
+<P i="141" n="deregister_tm_clones" l="0" v="{[0x15f0-0x15f1)}">
+<S i="142" l="0" v="{[0x15f0-0x1620)}"/>
+</P>
+<P i="143" n="register_tm_clones" l="0" v="{[0x1620-0x1621)}">
+<S i="144" l="0" v="{[0x1620-0x1660)}"/>
+</P>
+<P i="145" n="__do_global_dtors_aux" l="0" v="{[0x1660-0x1661)}">
+<S i="146" l="0" v="{[0x1660-0x16a0)}"/>
+</P>
+<P i="147" n="frame_dummy" l="0" v="{[0x16a0-0x16a1)}">
+<S i="148" l="0" v="{[0x16a0-0x16b0)}"/>
+</P>
+<P i="149" n="_fini" l="0" v="{[0x1ac4-0x1ac5)}">
+<S i="150" l="0" v="{[0x1ac4-0x1ad1)}"/>
+</P>
+</F>
+</LM>
+</HPCToolkitStructure>

@@ -1,0 +1,125 @@
+fnbounds: /home/Students/ghf7/spack/opt/spack/linux-zen3/hpctoolkit-2024.01.1-jq5fy545juqznjphsbbvy4xsm2g6w2q3/libexec/hpctoolkit/hpcfnbounds
+[1114781, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1114781, 0]: NULL (0): ip = 0x557edfd67004 (0x1004), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e8ee5e67 (0x29e67), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e91e320c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1114781, 0]: NULL (0): ip = 0x557edfd678a4 (0x18a4), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1114781, 0]: -- end backtrace ------------------------------------
+
+[1114781, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1114781, 0]: NULL (0): ip = 0x557edfd67004 (0x1004), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e8ee5e67 (0x29e67), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e91e320c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1114781, 0]: NULL (0): ip = 0x557edfd678a4 (0x18a4), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1114781, 0]: -- end backtrace ------------------------------------
+
+[1114781, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1114781, 0]: NULL (0): ip = 0x557edfd67004 (0x1004), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e8ee5e67 (0x29e67), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e91e320c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1114781, 0]: NULL (0): ip = 0x557edfd678a4 (0x18a4), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1114781, 0]: -- end backtrace ------------------------------------
+
+[1114781, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1114781, 0]: NULL (0): ip = 0x557edfd67004 (0x1004), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e8ee5e67 (0x29e67), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e91e320c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1114781, 0]: NULL (0): ip = 0x557edfd678a4 (0x18a4), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1114781, 0]: -- end backtrace ------------------------------------
+
+[1114781, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1114781, 0]: NULL (0): ip = 0x557edfd67004 (0x1004), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e8ee5e67 (0x29e67), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e91e320c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1114781, 0]: NULL (0): ip = 0x557edfd678a4 (0x18a4), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1114781, 0]: -- end backtrace ------------------------------------
+
+[1114781, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1114781, 0]: NULL (0): ip = 0x557edfd67004 (0x1004), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e8ee5e67 (0x29e67), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e91e320c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1114781, 0]: NULL (0): ip = 0x557edfd678a4 (0x18a4), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1114781, 0]: -- end backtrace ------------------------------------
+
+[1114781, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1114781, 0]: NULL (0): ip = 0x557edfd67004 (0x1004), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e8ee5e67 (0x29e67), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e91e320c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1114781, 0]: NULL (0): ip = 0x557edfd678a4 (0x18a4), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1114781, 0]: -- end backtrace ------------------------------------
+
+[1114781, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1114781, 0]: NULL (0): ip = 0x557edfd67004 (0x1004), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e8ee5e67 (0x29e67), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e91e320c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1114781, 0]: NULL (0): ip = 0x557edfd678a4 (0x18a4), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1114781, 0]: -- end backtrace ------------------------------------
+
+[1114781, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1114781, 0]: NULL (0): ip = 0x557edfd67004 (0x1004), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e8ee5e67 (0x29e67), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e91e320c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1114781, 0]: NULL (0): ip = 0x557edfd678a4 (0x18a4), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1114781, 0]: -- end backtrace ------------------------------------
+
+[1114781, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1114781, 0]: NULL (0): ip = 0x557edfd67004 (0x1004), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e8ee5e67 (0x29e67), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e91e320c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1114781, 0]: NULL (0): ip = 0x557edfd678a4 (0x18a4), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1114781, 0]: -- end backtrace ------------------------------------
+
+[1114781, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1114781, 0]: NULL (0): ip = 0x557edfd67004 (0x1004), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e8ee5e67 (0x29e67), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e91e320c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1114781, 0]: NULL (0): ip = 0x557edfd678a4 (0x18a4), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1114781, 0]: -- end backtrace ------------------------------------
+
+[1114781, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1114781, 0]: NULL (0): ip = 0x7fc6e9b2923e (0x2723e), load module = /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e9b0d37b (0xb37b), load module = /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e9b0d7e8 (0xb7e8), load module = /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e9b0e210 (0xc210), load module = /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e9b14f70 (0x12f70), load module = /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e9b17dad (0x15dad), load module = /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e8ee5e2a (0x29e2a), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e91e320c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1114781, 0]: NULL (0): ip = 0x557edfd678a4 (0x18a4), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1114781, 0]: -- end backtrace ------------------------------------
+
+[1114781, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1114781, 0]: NULL (0): ip = 0x7fc6e9b2923e (0x2723e), load module = /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e9b0d37b (0xb37b), load module = /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e9b0d7e8 (0xb7e8), load module = /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e9b0e210 (0xc210), load module = /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e9b14f70 (0x12f70), load module = /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e9b17dad (0x15dad), load module = /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e8ee5e2a (0x29e2a), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1114781, 0]: NULL (0): ip = 0x7fc6e91e320c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1114781, 0]: NULL (0): ip = 0x557edfd678a4 (0x18a4), load module = /home/Students/ghf7/mibench_ra_tune/automotive/susan/susan | lip 
+[1114781, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1114781, 0]: -- end backtrace ------------------------------------
+
+MEMORY: segment size: 4.0 meg, num segments: 2, total allocation: 8.0 meg, reclaims: 0
+MEMORY: total freeable: 0.0 meg, total non-freeable: 0.3 meg, malloc failures: 0
+UNWIND ANOMALIES: total: 59 errant: 13, total-frames: 130, total-libunwind-fails: 0
+ACC SUMMARY:
+         accelerator trace records: 0 (processed: 0, dropped: 0)
+         accelerator samples: 0 (recorded: 0, dropped: 0)
+SAMPLE ANOMALIES: blocks: 7 (async: 7, dlopen: 0), errors: 13 (segv: 0, soft: 13)
+SUMMARY: samples: 59 (recorded: 52, blocked: 7, errant: 13, trolled: 0, yielded: 0),
+         frames: 130 (trolled: 0)
+         intervals: 597 (suspicious: 0)

@@ -1,0 +1,92 @@
+fnbounds: /home/Students/ghf7/spack/opt/spack/linux-zen3/hpctoolkit-2024.01.1-jq5fy545juqznjphsbbvy4xsm2g6w2q3/libexec/hpctoolkit/hpcfnbounds
+[1111921, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d8704 (0x45704), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d890a (0x4590a), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3bcded (0x29ded), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f60520c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1111921, 0]: NULL (0): ip = 0x5586805d2f14 (0x32f14), load module = /usr/bin/bash | lip 
+[1111921, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1111921, 0]: -- end backtrace ------------------------------------
+
+[1111921, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d8704 (0x45704), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d890a (0x4590a), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3bcded (0x29ded), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f60520c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1111921, 0]: NULL (0): ip = 0x5586805d2f14 (0x32f14), load module = /usr/bin/bash | lip 
+[1111921, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1111921, 0]: -- end backtrace ------------------------------------
+
+[1111921, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d8704 (0x45704), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d890a (0x4590a), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3bcded (0x29ded), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f60520c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1111921, 0]: NULL (0): ip = 0x5586805d2f14 (0x32f14), load module = /usr/bin/bash | lip 
+[1111921, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1111921, 0]: -- end backtrace ------------------------------------
+
+[1111921, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d8704 (0x45704), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d890a (0x4590a), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3bcded (0x29ded), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f60520c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1111921, 0]: NULL (0): ip = 0x5586805d2f14 (0x32f14), load module = /usr/bin/bash | lip 
+[1111921, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1111921, 0]: -- end backtrace ------------------------------------
+
+[1111921, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d8704 (0x45704), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d890a (0x4590a), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3bcded (0x29ded), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f60520c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1111921, 0]: NULL (0): ip = 0x5586805d2f14 (0x32f14), load module = /usr/bin/bash | lip 
+[1111921, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1111921, 0]: -- end backtrace ------------------------------------
+
+[1111921, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d8704 (0x45704), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d890a (0x4590a), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3bcded (0x29ded), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f60520c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1111921, 0]: NULL (0): ip = 0x5586805d2f14 (0x32f14), load module = /usr/bin/bash | lip 
+[1111921, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1111921, 0]: -- end backtrace ------------------------------------
+
+[1111921, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d8704 (0x45704), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d890a (0x4590a), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3bcded (0x29ded), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f60520c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1111921, 0]: NULL (0): ip = 0x5586805d2f14 (0x32f14), load module = /usr/bin/bash | lip 
+[1111921, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1111921, 0]: -- end backtrace ------------------------------------
+
+[1111921, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d8704 (0x45704), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d890a (0x4590a), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3bcded (0x29ded), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f60520c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1111921, 0]: NULL (0): ip = 0x5586805d2f14 (0x32f14), load module = /usr/bin/bash | lip 
+[1111921, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1111921, 0]: -- end backtrace ------------------------------------
+
+[1111921, 0]: -- begin new backtrace (innermost first) [PARTIAL] ----------
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d8704 (0x45704), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3d890a (0x4590a), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f3bcded (0x29ded), load module = /usr/lib/x86_64-linux-gnu/libc.so.6 | lip 
+[1111921, 0]: NULL (0): ip = 0x7f3a5f60520c (0xc20c), load module = /home/Students/ghf7/spack/opt/spack/linux-zen2/libmonitor-2023.03.15-fznfygi23xyphhchypjq5bg5okcitjw4/lib/libmonitor.so.0.0.0 | lip 
+[1111921, 0]: NULL (0): ip = 0x5586805d2f14 (0x32f14), load module = /usr/bin/bash | lip 
+[1111921, 0]: NULL (0): ip = 0x0 (0x2a556e6e6f726d20), load module = (null) | lip 
+[1111921, 0]: -- end backtrace ------------------------------------
+
+MEMORY: segment size: 4.0 meg, num segments: 2, total allocation: 8.0 meg, reclaims: 0
+MEMORY: total freeable: 0.0 meg, total non-freeable: 0.4 meg, malloc failures: 0
+UNWIND ANOMALIES: total: 39 errant: 9, total-frames: 160, total-libunwind-fails: 0
+ACC SUMMARY:
+         accelerator trace records: 0 (processed: 0, dropped: 0)
+         accelerator samples: 0 (recorded: 0, dropped: 0)
+SAMPLE ANOMALIES: blocks: 7 (async: 7, dlopen: 0), errors: 9 (segv: 0, soft: 9)
+SUMMARY: samples: 39 (recorded: 32, blocked: 7, errant: 9, trolled: 0, yielded: 0),
+         frames: 160 (trolled: 0)
+         intervals: 1340 (suspicious: 0)

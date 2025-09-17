@@ -1,0 +1,12 @@
+
+ Performance counter stats for 'bash -c exec ./search_small > output_small.txt':
+
+         2,868,099      L1-dcache-loads                                             
+            90,780      L1-dcache-load-misses     #    3.17% of all L1-dcache accesses
+
+       0.005841716 seconds time elapsed
+
+       0.005973000 seconds user
+       0.000000000 seconds sys
+
+

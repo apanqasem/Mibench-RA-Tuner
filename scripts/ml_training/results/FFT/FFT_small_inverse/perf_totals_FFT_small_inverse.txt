@@ -1,0 +1,12 @@
+
+ Performance counter stats for 'bash -c exec ./fft 4 8192 -i > output_small.inv.txt':
+
+        15,190,755      L1-dcache-loads                                             
+           197,458      L1-dcache-load-misses     #    1.30% of all L1-dcache accesses
+
+       0.012714854 seconds time elapsed
+
+       0.004273000 seconds user
+       0.008547000 seconds sys
+
+

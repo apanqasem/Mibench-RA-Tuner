@@ -1,0 +1,12 @@
+
+ Performance counter stats for 'bash -c exec ./fft 8 32768 > output_large.txt':
+
+        96,910,630      L1-dcache-loads                                             
+           358,012      L1-dcache-load-misses     #    0.37% of all L1-dcache accesses
+
+       0.044626493 seconds time elapsed
+
+       0.036612000 seconds user
+       0.008136000 seconds sys
+
+

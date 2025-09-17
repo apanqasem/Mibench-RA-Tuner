@@ -1,0 +1,12 @@
+
+ Performance counter stats for 'bash -c exec ./sha input_small.asc > output_small.txt':
+
+         3,921,379      L1-dcache-loads                                             
+            98,062      L1-dcache-load-misses     #    2.50% of all L1-dcache accesses
+
+       0.008770883 seconds time elapsed
+
+       0.008902000 seconds user
+       0.000000000 seconds sys
+
+

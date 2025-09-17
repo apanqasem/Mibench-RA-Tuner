@@ -1,0 +1,107 @@
+version: 0
+inputs:
+  - &L1-dcache-load-misses-sum-x5b_0x0x5d_-execution
+    metric: L1-dcache-load-misses
+    scope: execution
+    formula: $$
+    combine: sum
+  - &L1-dcache-load-misses-sum-x5b_0x0x5d_-lex_aware
+    metric: L1-dcache-load-misses
+    scope: lex_aware
+    formula: $$
+    combine: sum
+  - &L1-dcache-load-misses-sum-x5b_0x0x5d_-function
+    metric: L1-dcache-load-misses
+    scope: function
+    formula: $$
+    combine: sum
+  - &perfx3a_x3a_L1-DCACHE-LOAD-MISSES-sum-x5b_0x0x5d_-execution
+    metric: perf::L1-DCACHE-LOAD-MISSES
+    scope: execution
+    formula: $$
+    combine: sum
+  - &perfx3a_x3a_L1-DCACHE-LOAD-MISSES-sum-x5b_0x0x5d_-lex_aware
+    metric: perf::L1-DCACHE-LOAD-MISSES
+    scope: lex_aware
+    formula: $$
+    combine: sum
+  - &perfx3a_x3a_L1-DCACHE-LOAD-MISSES-sum-x5b_0x0x5d_-function
+    metric: perf::L1-DCACHE-LOAD-MISSES
+    scope: function
+    formula: $$
+    combine: sum
+  - &L1-dcache-loads-sum-x5b_0x0x5d_-execution
+    metric: L1-dcache-loads
+    scope: execution
+    formula: $$
+    combine: sum
+  - &L1-dcache-loads-sum-x5b_0x0x5d_-lex_aware
+    metric: L1-dcache-loads
+    scope: lex_aware
+    formula: $$
+    combine: sum
+  - &L1-dcache-loads-sum-x5b_0x0x5d_-function
+    metric: L1-dcache-loads
+    scope: function
+    formula: $$
+    combine: sum
+  - &perfx3a_x3a_L1-DCACHE-LOADS-sum-x5b_0x0x5d_-execution
+    metric: perf::L1-DCACHE-LOADS
+    scope: execution
+    formula: $$
+    combine: sum
+  - &perfx3a_x3a_L1-DCACHE-LOADS-sum-x5b_0x0x5d_-lex_aware
+    metric: perf::L1-DCACHE-LOADS
+    scope: lex_aware
+    formula: $$
+    combine: sum
+  - &perfx3a_x3a_L1-DCACHE-LOADS-sum-x5b_0x0x5d_-function
+    metric: perf::L1-DCACHE-LOADS
+    scope: function
+    formula: $$
+    combine: sum
+roots:
+  - name: perf::L1-DCACHE-LOADS
+    description: L1 data cache
+    variants:
+      Sum:
+        render: [number, percent]
+        formula:
+          inclusive:
+            standard: *perfx3a_x3a_L1-DCACHE-LOADS-sum-x5b_0x0x5d_-execution
+          exclusive:
+            custom: *perfx3a_x3a_L1-DCACHE-LOADS-sum-x5b_0x0x5d_-lex_aware
+            standard: *perfx3a_x3a_L1-DCACHE-LOADS-sum-x5b_0x0x5d_-function
+  - name: L1-dcache-loads
+    description: L1 data cache
+    variants:
+      Sum:
+        render: [number, percent]
+        formula:
+          inclusive:
+            standard: *L1-dcache-loads-sum-x5b_0x0x5d_-execution
+          exclusive:
+            custom: *L1-dcache-loads-sum-x5b_0x0x5d_-lex_aware
+            standard: *L1-dcache-loads-sum-x5b_0x0x5d_-function
+  - name: perf::L1-DCACHE-LOAD-MISSES
+    description: L1 data cache
+    variants:
+      Sum:
+        render: [number, percent]
+        formula:
+          inclusive:
+            standard: *perfx3a_x3a_L1-DCACHE-LOAD-MISSES-sum-x5b_0x0x5d_-execution
+          exclusive:
+            custom: *perfx3a_x3a_L1-DCACHE-LOAD-MISSES-sum-x5b_0x0x5d_-lex_aware
+            standard: *perfx3a_x3a_L1-DCACHE-LOAD-MISSES-sum-x5b_0x0x5d_-function
+  - name: L1-dcache-load-misses
+    description: L1 data cache
+    variants:
+      Sum:
+        render: [number, percent]
+        formula:
+          inclusive:
+            standard: *L1-dcache-load-misses-sum-x5b_0x0x5d_-execution
+          exclusive:
+            custom: *L1-dcache-load-misses-sum-x5b_0x0x5d_-lex_aware
+            standard: *L1-dcache-load-misses-sum-x5b_0x0x5d_-function

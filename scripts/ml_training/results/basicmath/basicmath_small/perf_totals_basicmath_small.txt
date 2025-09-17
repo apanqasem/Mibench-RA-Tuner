@@ -1,0 +1,12 @@
+
+ Performance counter stats for 'bash -c exec ./basicmath_small > output_small.txt':
+
+        17,902,622      L1-dcache-loads                                             
+           128,839      L1-dcache-load-misses     #    0.72% of all L1-dcache accesses
+
+       0.016529422 seconds time elapsed
+
+       0.016608000 seconds user
+       0.000000000 seconds sys
+
+

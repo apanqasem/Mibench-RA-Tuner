@@ -1,0 +1,142 @@
+<?xml version="1.0"?>
+<!DOCTYPE HPCToolkitStructure [
+<!-- ******************************************************************** -->
+<!-- HPCToolkit Structure DTD                                             -->
+<!-- Version 4.9                                                          -->
+<!-- ******************************************************************** -->
+
+<!ELEMENT HPCToolkitStructure (LM)*>
+<!ATTLIST HPCToolkitStructure
+        version CDATA #REQUIRED
+        i       CDATA #REQUIRED
+        n       CDATA #IMPLIED>
+  <!-- Load module: -->
+  <!--   (i)d: unique identifier for cross referencing -->
+  <!--   (n)ame -->
+  <!--   (l)ine range: "beg-end" (inclusive range) -->
+  <!--   (v)ma-range-set: "{[beg-end), [beg-end)...}" -->
+  <!--   (t)arget: target function address -->
+  <!--   (d)evice: device name -->
+  <!ELEMENT LM (F|P)*>
+  <!ATTLIST LM
+        i CDATA #REQUIRED
+        n CDATA #REQUIRED
+        has-calls CDATA #REQUIRED
+        v CDATA #IMPLIED>
+  <!-- File: -->
+  <!ELEMENT F (P|L|S)*>
+  <!ATTLIST F
+        i CDATA #REQUIRED
+        n CDATA #REQUIRED>
+  <!-- Procedure: ln=link name (if different than name) -->
+  <!ELEMENT P (P|A|L|S|C)*>
+  <!ATTLIST P
+        i  CDATA #REQUIRED
+        n  CDATA #REQUIRED
+        ln CDATA #IMPLIED
+        l  CDATA #IMPLIED
+        s  CDATA #IMPLIED
+        v  CDATA #IMPLIED>
+  <!-- Alien: (f)ilename -->
+  <!ELEMENT A (A|L|S|C)*>
+  <!ATTLIST A
+        i CDATA #REQUIRED
+        f CDATA #IMPLIED
+        n CDATA #IMPLIED
+        ln CDATA #IMPLIED
+        l CDATA #IMPLIED
+        v CDATA #IMPLIED>
+  <!-- Loop -->
+  <!ELEMENT L (A|L|S|C)*>
+  <!ATTLIST L
+        i CDATA #REQUIRED
+        l CDATA #REQUIRED
+        f CDATA #IMPLIED
+        v CDATA #IMPLIED>
+  <!-- Statement -->
+  <!ELEMENT S EMPTY>
+  <!ATTLIST S
+        i CDATA #REQUIRED
+        l CDATA #REQUIRED
+        v CDATA #IMPLIED>
+  <!-- Callsite (a special Statement) -->
+  <!ELEMENT C (C)*>
+  <!ATTLIST C
+        i CDATA #REQUIRED
+        l CDATA #REQUIRED
+        v CDATA #IMPLIED
+        t CDATA #IMPLIED
+        d CDATA #IMPLIED>
+]>
+<HPCToolkitStructure i="0" version="4.9" n="">
+<LM i="2" n="/home/Students/ghf7/mibench_ra_tune/security/sha/hpctoolkit-sha_small-measurements/vdso/4b3cd0734cf5a052f9d7db3e9542d5f1.vdso" has-calls="0" v="{}">
+<F i="3" n="[4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]">
+<P i="4" n="targ6e0 [4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" ln="targ6e0" l="0" v="{[0x6e0-0x6e1)}">
+<S i="5" l="0" v="{[0x6e0-0x70d) [0x72e-0x74d) [0x7a8-0xbd0)}"/>
+<L i="6" l="0" f="[4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" v="{[0x70d-0x70e)}">
+<S i="7" l="0" v="{[0x70d-0x72e)}"/>
+</L>
+<L i="8" l="0" f="[4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" v="{[0x74d-0x74e)}">
+<S i="9" l="0" v="{[0x74d-0x7a8)}"/>
+</L>
+</P>
+<P i="10" n="__vdso_gettimeofday [4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" ln="__vdso_gettimeofday" l="0" v="{[0xbd0-0xbd1)}">
+<S i="11" l="0" v="{[0xa20-0xa3d) [0xa99-0xaa6) [0xab7-0xadc) [0xaf0-0xb37) [0xb8f-0xbaa) [0xbbb-0xbc5) [0xbd0-0xbd5)}"/>
+<L i="12" l="0" f="[4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" v="{[0xa3d-0xa3e)}">
+<S i="13" l="0" v="{[0xa3d-0xa99) [0xadd-0xaf0)}"/>
+</L>
+<L i="14" l="0" f="[4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" v="{[0xaa6-0xaa7)}">
+<S i="15" l="0" v="{[0xaa6-0xab7)}"/>
+</L>
+<L i="16" l="0" f="[4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" v="{[0xb37-0xb38)}">
+<S i="17" l="0" v="{[0xb37-0xb8f) [0xbc5-0xbcc)}"/>
+</L>
+<L i="18" l="0" f="[4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" v="{[0xbaa-0xbab)}">
+<S i="19" l="0" v="{[0xbaa-0xbbb)}"/>
+</L>
+</P>
+<P i="20" n="__vdso_time [4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" ln="__vdso_time" l="0" v="{[0xbe0-0xbe1)}">
+<S i="21" l="0" v="{[0xbe0-0xc0a)}"/>
+</P>
+<P i="22" n="__vdso_clock_gettime [4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" ln="__vdso_clock_gettime" l="0" v="{[0xc10-0xc11)}">
+<S i="23" l="0" v="{[0x7b0-0x7f4) [0x83d-0x84a) [0x85b-0x874) [0x875-0x88c) [0x89e-0x8be) [0x8dd-0x8e1) [0x8f5-0x915) [0x962-0x97e) [0x98f-0x9b8) [0x9cf-0x9e5) [0x9f8-0xa0d) [0xa18-0xa1f) [0xc10-0xc15)}"/>
+<L i="24" l="0" f="[4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" v="{[0x7f4-0x7f5)}">
+<S i="25" l="0" v="{[0x7f4-0x83d) [0x88d-0x89e)}"/>
+</L>
+<L i="26" l="0" f="[4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" v="{[0x84a-0x84b)}">
+<S i="27" l="0" v="{[0x84a-0x85b)}"/>
+</L>
+<L i="28" l="0" f="[4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" v="{[0x8be-0x8bf)}">
+<S i="29" l="0" v="{[0x8be-0x8dd) [0x8e1-0x8f5)}"/>
+</L>
+<L i="30" l="0" f="[4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" v="{[0x915-0x916)}">
+<S i="31" l="0" v="{[0x915-0x962) [0xa0d-0xa14)}"/>
+</L>
+<L i="32" l="0" f="[4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" v="{[0x97e-0x97f)}">
+<S i="33" l="0" v="{[0x97e-0x98f)}"/>
+</L>
+<L i="34" l="0" f="[4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" v="{[0x9b8-0x9b9)}">
+<S i="35" l="0" v="{[0x9b8-0x9cf) [0xa14-0xa18)}"/>
+</L>
+<L i="36" l="0" f="[4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" v="{[0x9e5-0x9e6)}">
+<S i="37" l="0" v="{[0x9e5-0x9f8)}"/>
+</L>
+</P>
+<P i="38" n="__vdso_clock_getres [4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" ln="__vdso_clock_getres" l="0" v="{[0xc20-0xc21)}">
+<S i="39" l="0" v="{[0xc20-0xc83)}"/>
+</P>
+<P i="40" n="__vdso_getcpu [4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" ln="__vdso_getcpu" l="0" v="{[0xc90-0xc91)}">
+<S i="41" l="0" v="{[0xc90-0xcb6)}"/>
+</P>
+<P i="42" n="__vdso_sgx_enter_enclave [4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" ln="__vdso_sgx_enter_enclave" l="0" v="{[0xcc0-0xcc1)}">
+<S i="43" l="0" v="{[0xcc0-0xcc7) [0xd0f-0xd31)}"/>
+<L i="44" l="0" f="[4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" v="{[0xcc7-0xcc8)}">
+<S i="45" l="0" v="{[0xcc7-0xcdc) [0xcf0-0xd0f) [0xd31-0xd5d)}"/>
+<L i="46" l="0" f="[4b3cd0734cf5a052f9d7db3e9542d5f1.vdso]" v="{[0xcdc-0xcdd)}">
+<S i="47" l="0" v="{[0xcdc-0xcf0)}"/>
+</L>
+</L>
+</P>
+</F>
+</LM>
+</HPCToolkitStructure>
