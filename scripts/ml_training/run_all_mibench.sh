@@ -177,7 +177,7 @@ run_benchmark_dynamic() {
 	#	for ra in ${ras}; do 
 	#			for max_reg in ${max_regs}; do 
   #        ./build_script.sh ${opt} ${ra} ${max_reg}
-  #        run_single_cmd_wrapper 
+  #        run_single_cmd_wrapper pass: bench, src-dir, build_var (opt, ra, max_reg)
   #      done  
   #  done
   # done
