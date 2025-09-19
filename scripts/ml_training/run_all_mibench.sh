@@ -48,9 +48,11 @@ run_single_cmd() {
   local raw_cmd="$3"
   local variant="$4"
   local bench_variant="$5"
+  # local build_variant="$6"
 
   bench_variant="$(sanitize_suffix "$bench_variant")"
 
+  # Add build_variant naming convention
   local program_out="program_output_${bench_variant}.txt"
   local perf_out="perf_totals_${bench_variant}.txt"
   local measure_dir="hpctoolkit-${bench_variant}-measurements"
@@ -140,6 +142,7 @@ run_single_cmd() {
     fi
   fi
 
+# local dest="$RESULTS_DIR/$bench/$bench_variant/$build_variant"
   local dest="$RESULTS_DIR/$bench/$bench_variant"
   rm -rf "$dest"
   mkdir -p "$dest"
@@ -172,12 +175,14 @@ run_benchmark_dynamic() {
 
   pushd "$src_dir" >/dev/null
 
+  # add this line here vvvv
+  # mkdir -p "$RESULTS_DIR/$bench"
   # build variant loop - added by Apan 
   # for opt in ${opt_flags}; do 
 	#	for ra in ${ras}; do 
 	#			for max_reg in ${max_regs}; do 
   #        ./build_script.sh ${opt} ${ra} ${max_reg}
-  #        run_single_cmd_wrapper pass: bench, src-dir, build_var (opt, ra, max_reg)
+  #        run_single_cmd_wrapper bench, src_dir, build_variant=(opt, ra, max_reg)
   #      done  
   #  done
   # done
@@ -214,6 +219,7 @@ run_benchmark_dynamic() {
   # make sure output file/directories from each variant is distinguishable 
   mkdir -p "$RESULTS_DIR/$bench" # maybe move this before the triple-nested loop
 
+# Begin new function
   local has_any=0
   for variant in small large; do
     if [ -f "runme_${variant}.sh" ]; then has_any=1; fi
@@ -253,9 +259,10 @@ run_benchmark_dynamic() {
         bench_variant="${bench_variant}_${suffix}"
       fi
 
-      run_single_cmd "$bench" "$src_dir" "$cmd" "$variant" "$bench_variant"
+      run_single_cmd "$bench" "$src_dir" "$cmd" "$variant" "$bench_variant" # "$build_variant"
     done
   done
+# End new function
 
   popd >/dev/null
 
