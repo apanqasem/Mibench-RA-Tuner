@@ -172,6 +172,16 @@ run_benchmark_dynamic() {
 
   pushd "$src_dir" >/dev/null
 
+  # build variant loop - added by Apan 
+  # for opt in ${opt_flags}; do 
+	#	for ra in ${ras}; do 
+	#			for max_reg in ${max_regs}; do 
+  #        ./build_script.sh ${opt} ${ra} ${max_reg}
+  #        run_single_cmd_wrapper 
+  #      done  
+  #  done
+  # done
+
   if [ -f Makefile ]; then
     echo "[BUILD] Patching Makefile (remove -static, ensure -g)..."
     cp Makefile Makefile.bak
@@ -198,6 +208,10 @@ run_benchmark_dynamic() {
 
   if [ -f Makefile.bak ]; then mv -f Makefile.bak Makefile; fi
 
+  # refactor run command code - Apan 
+  # wrap the code in this function into a new function run_single_cmd_wrapper()
+  # insert call to run_single_cmd_wrapper() in the triply nested at line: 179
+  # make sure output file/directories from each variant is distinguishable 
   mkdir -p "$RESULTS_DIR/$bench"
 
   local has_any=0
