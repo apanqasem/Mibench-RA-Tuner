@@ -23,9 +23,9 @@ function exists_in_list() {
 
 reps=20
 
-opt_flags="-O1"
-ras="basic" #  greedy"
-max_regs="4" #  8 16"
+opt_flags="-O1 -O2 -O3"
+ras="basic greedy"
+max_regs="3 4 6 8 10 12 14 16"
 for domain in `ls`; do
   if [ -d $domain ]; then
 #    echo $domain
