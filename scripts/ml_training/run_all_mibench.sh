@@ -212,7 +212,7 @@ run_benchmark_dynamic() {
   # wrap the code in this function into a new function run_single_cmd_wrapper()
   # insert call to run_single_cmd_wrapper() in the triply nested at line: 179
   # make sure output file/directories from each variant is distinguishable 
-  mkdir -p "$RESULTS_DIR/$bench"
+  mkdir -p "$RESULTS_DIR/$bench" # maybe move this before the triple-nested loop
 
   local has_any=0
   for variant in small large; do
