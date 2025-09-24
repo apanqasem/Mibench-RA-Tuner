@@ -158,6 +158,58 @@ run_single_cmd() {
   popd >/dev/null
 }
 
+# -------------------------------------------------------------
+# New wrapper for running a command within a build variant
+# -------------------------------------------------------------
+run_single_cmd_wrapper(){
+  local bench="$1"
+  local src_dir="$2"
+  local build_variant="$3"
+  
+  local has_any=0
+  for variant in small large; do
+    if [ -f "runme_${variant}.sh" ]; then has_any=1; fi
+  done
+  if [ "$has_any" -eq 0 ]; then
+    echo "[WARN] neither runme_small.sh nor runme_large.sh found in $src_dir. Skipping."
+    popd >/dev/null
+    return 1
+  fi
+
+  for variant in small large; do
+    local runme_file="runme_${variant}.sh"
+    if [ ! -f "$runme_file" ]; then continue; fi
+
+    mapfile -t lines < <(grep -v '^\s*#' "$runme_file" | sed -E '/^\s*$/d' || true)
+    if [ ${#lines[@]} -eq 0 ]; then
+      echo "[WARN] $runme_file contains no executable lines; skipping."
+      continue
+    fi
+
+    for raw_cmd in "${lines[@]}"; do
+      cmd=$(echo "$raw_cmd" | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//')
+
+      # -------------------------------
+      # Determine optional meaningful suffix
+      # -------------------------------
+      case "$cmd" in
+        *-s*) suffix="smoothing" ;;
+        *-e*) suffix="edges" ;;
+        *-c*) suffix="corners" ;;
+        *-i*) suffix="inverse" ;;
+        *) suffix="" ;;
+      esac
+
+      bench_variant="${bench}_${variant}"
+      if [ -n "$suffix" ]; then
+        bench_variant="${bench_variant}_${suffix}"
+      fi
+
+      run_single_cmd "$bench" "$src_dir" "$cmd" "$variant" "$bench_variant" "$build_variant"
+    done
+  done
+}
+
 # -------------------------
 # Main worker for a benchmark base name
 # -------------------------
@@ -175,10 +227,10 @@ run_benchmark_dynamic() {
 
   pushd "$src_dir" >/dev/null
 
-  # add this line here vvvv
-  # mkdir -p "$RESULTS_DIR/$bench"
-  # build variant loop - added by Apan
+  # added this new line here from below
+  mkdir -p "$RESULTS_DIR/$bench"
   
+  # build variant loop - added by Apan
   opt_flags="-O1" #-O2 -O3"
   ras="basic" # greedy"
   max_regs="3 4" # 6 8 10 12 14 16"
@@ -222,7 +274,7 @@ run_benchmark_dynamic() {
   # wrap the code in this function into a new function run_single_cmd_wrapper()
   # insert call to run_single_cmd_wrapper() in the triply nested at line: 179
   # make sure output file/directories from each variant is distinguishable 
-  mkdir -p "$RESULTS_DIR/$bench" # maybe move this before the triple-nested loop
+  # mkdir -p "$RESULTS_DIR/$bench" # maybe move this before the triple-nested loop
 
 # Begin new function
   local has_any=0
