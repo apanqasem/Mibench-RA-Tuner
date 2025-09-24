@@ -177,14 +177,19 @@ run_benchmark_dynamic() {
 
   # add this line here vvvv
   # mkdir -p "$RESULTS_DIR/$bench"
-  # build variant loop - added by Apan 
+  # build variant loop - added by Apan
+  
+  opt_flags="-O1" #-O2 -O3"
+  ras="basic" # greedy"
+  max_regs="3 4" # 6 8 10 12 14 16"
   # for opt in ${opt_flags}; do 
-	#	for ra in ${ras}; do 
-	#			for max_reg in ${max_regs}; do 
-  #        ./build_script.sh ${opt} ${ra} ${max_reg}
-  #        run_single_cmd_wrapper bench, src_dir, build_variant=(opt, ra, max_reg)
-  #      done  
-  #  done
+  # 	for ra in ${ras}; do 
+  #		for max_reg in ${max_regs}; do 
+  #        		./build_script.sh ${opt} ${ra} ${max_reg}
+  #			build_variant = "${opt}_${ra}_${max_regs}"
+  #       		run_single_cmd_wrapper bench, src_dir, build_variant
+  #     	done  
+  # 	done
   # done
 
   if [ -f Makefile ]; then
